@@ -7,3 +7,5 @@ In this project you have to use these components
 -ESP32-C3
 
 Also i made the watch case in FUSION360 but you have to buy Apple Watch strap. It's 100 percent compatible with case.
+
+# DO NOT FORGET TO WRITE YOUR OWN WIFI, WIFI PASSWORD AND HTTP IN THE CODE. I MARKED THE PLACES WITH PARANTHESES.
