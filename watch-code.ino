@@ -196,7 +196,7 @@ void wifiIleSaatiAyarla() {
 
 bool httpIleSaatiAl() {
   HTTPClient http;
-  http.begin("(FIND YOUR HTTP THAT WHERE YOU LIVE");
+  http.begin("(FIND YOUR HTTP THAT WHERE YOU LIVE)";
   int httpCode = http.GET();
 
   bool basarili = false;
