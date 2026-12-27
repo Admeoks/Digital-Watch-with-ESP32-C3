@@ -27,8 +27,8 @@ uint16_t colorBg;
 uint16_t colorAccent; // dijital saatin ikinci rengi
 
 // ---- WiFi bilgilerini buraya yaz ----
-const char* ssid = "TP-Link_B3F3";
-const char* password = "13812706";
+const char* ssid = "(WRITE YOUR OWN WIFI)";
+const char* password = "(WRITE YOUR OWN WIFI PASSWORD)";
 
 // ---- Türkiye saat dilimi ayarları ----
 const long  gmtOffset_sec = 3 * 3600;
@@ -196,7 +196,7 @@ void wifiIleSaatiAyarla() {
 
 bool httpIleSaatiAl() {
   HTTPClient http;
-  http.begin("http://worldtimeapi.org/api/timezone/Europe/Istanbul");
+  http.begin("(FIND YOUR HTTP THAT WHERE YOU LIVE");
   int httpCode = http.GET();
 
   bool basarili = false;
